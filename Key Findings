@@ -1,3 +1,13 @@
 Email Address Found: info@networkwalks.com → Exposed publicly and linked directly to the organization’s domain.
 (Note: Only one email entity was returned in this run, but Maltego may reveal more depending on available public data and transforms used.)
 
+Why This Matters in Footprinting
+1.	Attack Surface: Exposed emails can be targeted for phishing, spear phishing, or brute force login attempts.
+2.	Social Engineering Risk: Publicly available contact details give attackers entry points.
+3.	Defensive Awareness: Organizations should minimize exposed emails, use role based addresses, and implement anti phishing measures.
+4.	Reconnaissance Value: Email discovery helps build a map of the organization’s communication channels and external integrations.
+Learning Outcome
+This task demonstrates how Maltego transforms can uncover sensitive information like email addresses, which is critical in both offensive and defensive cybersecurity. Even a single exposed email (info@networkwalks.com) represents a potential attack vector. For defenders, this highlights the importance of reducing public exposure and implementing layered security controls.
+Author: Michael Tetteh 
+🎓 Coursework: Cybersecurity — Footprinting Assignment 
+🔗 GitHub Repo: Contains detailed reports, outputs, and analysis for each tool
