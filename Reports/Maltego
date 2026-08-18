@@ -1,1 +1,8 @@
+Using Maltego to Discover Email Addresses in Footprinting
+Task Executed: Transform: [Utilities] To Email Addresses [Search Engine]
+Target Entity: networkwalks.com
+What Maltego Does
+1.	Email Discovery: Runs transforms to identify email addresses linked to a domain from public sources.
+2.	Entity Expansion: Builds relationships between domains, emails, IPs, and infrastructure.
+3.	Reconnaissance: Helps attackers and defenders see exposed contact points that could be exploited or hardened.
 
